@@ -1,0 +1,38 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    /* background: #000; */
+    display: flex;
+    font-family: sans-serif;
+}
+
+.header{
+    /* display: flex; */
+    position: fixed;
+    height: 56px;
+    width: 100%;
+}
+.container{
+    border: 1px solid black;
+    height: 56px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.content{
+    margin-top: 56px;
+}
+.contentContainer{
+    border: 1px solid rgb(255, 0, 0);
+    position: fixed;
+    display: flex;
+    /* margin-top: 56px; */
+    height: 100%;
+    width: 100px;
+    flex: 1;
+    left: 0;
+}
